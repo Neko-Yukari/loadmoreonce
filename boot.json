@@ -1,0 +1,24 @@
+{
+  "name": "loadmoreonce",
+  "nickName": {
+    "en": "Load More Once",
+    "cn": "批量导入模组"
+  },
+  "version": "1.0.0",
+  "styleFileList": [],
+  "scriptFileList": [
+    "loadmoreonce.js"
+  ],
+  "tweeFileList": [],
+  "imgFileList": [],
+  "additionFile": [],
+  "additionBinaryFile": [],
+  "additionDir": [],
+  "addonPlugin": [],
+  "dependenceInfo": [
+    {
+      "modName": "ModLoaderGui",
+      "version": ">=1.9.1"
+    }
+  ]
+}
