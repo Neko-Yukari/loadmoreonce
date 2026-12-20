@@ -91,4 +91,4 @@ Success: 4/5. 刷新页面后生效 | Failed: broken.mod.zip: bootJson无效
 
 ## License
 
-MIT
+[MITNC-1.0](./LICENSE)
