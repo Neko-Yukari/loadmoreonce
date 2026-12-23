@@ -1,5 +1,9 @@
 # loadmoreonce
 
+<!-- no-claude-badge:start -->
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-dc2626.svg)](./LICENSE) [![declauded](https://raw.githubusercontent.com/delip/declauded/main/declauded.svg)](https://github.com/delip/declauded)
+<!-- no-claude-badge:end -->
+
 给 **Degrees of Lewdity**（SugarCube + ModLoader）的一个小模组：**一次选中多个 zip 批量添加旁加载模组**。
 
 > A tiny mod for Degrees of Lewdity that lets ModLoaderGui's sideload picker accept **multiple zip files at once**.
